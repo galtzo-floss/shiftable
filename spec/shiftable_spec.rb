@@ -2,6 +2,6 @@
 
 RSpec.describe Shiftable do
   it "has a version number" do
-    expect(Shiftable::VERSION).not_to be nil
+    expect(Shiftable::VERSION).not_to be_nil
   end
 end

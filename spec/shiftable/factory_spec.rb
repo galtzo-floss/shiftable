@@ -29,10 +29,10 @@ RSpec.describe "factory definitions" do
     space_treaty: [
       [],
       [:multivirate],
-      [:multivirate, { virates: { planet: 1 } }],
-      [:multivirate, { virates: { planet: 2, space_station: 1 } }],
-      [:multivirate, { virates: { planet: 1, space_station: 2, space_federation: 3 } }],
-      [:multivirate, { virates: { space_station: 3 } }]
+      [:multivirate, {virates: {planet: 1}}],
+      [:multivirate, {virates: {planet: 2, space_station: 1}}],
+      [:multivirate, {virates: {planet: 1, space_station: 2, space_federation: 3}}],
+      [:multivirate, {virates: {space_station: 3}}]
     ],
     space_treaty_signature: [
       [],

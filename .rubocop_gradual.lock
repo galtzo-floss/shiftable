@@ -1,0 +1,13 @@
+{
+  "spec/factories/space_treaty_signatures.rb:102115250": [
+    [7, 19, 15, "FactoryBot/FactoryAssociationWithStrategy: Use an implicit, explicit or inline definition instead of hard coding a strategy for setting association within factory.", 3745406040],
+    [10, 19, 22, "FactoryBot/FactoryAssociationWithStrategy: Use an implicit, explicit or inline definition instead of hard coding a strategy for setting association within factory.", 2561472891],
+    [13, 19, 25, "FactoryBot/FactoryAssociationWithStrategy: Use an implicit, explicit or inline definition instead of hard coding a strategy for setting association within factory.", 3893283500]
+  ],
+  "spec/shared_examples/shiftable_collection.rb:1571468865": [
+    [105, 9, 64, "RSpec/OverwritingSetup: `signature` is already defined.", 3605781131]
+  ],
+  "spec/shiftable/factory_spec.rb:253486366": [
+    [3, 16, 21, "RSpec/DescribeClass: The first argument to describe should be the class or module being tested.", 1227280567]
+  ]
+}

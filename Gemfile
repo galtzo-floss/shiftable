@@ -1,37 +1,66 @@
 # frozen_string_literal: true
 
-source "https://rubygems.org"
+# kettle-jem:freeze
+# To retain chunks of comments & code during kettle-jem templating:
+# Wrap custom sections with freeze markers (e.g., as above and below this comment chunk).
+# kettle-jem will then preserve content between those markers across template runs.
+# kettle-jem:unfreeze
 
-# Specify your gem's dependencies in shiftable.gemspec
+source "https://gem.coop"
+
+git_source(:codeberg) { |repo_name| "https://codeberg.org/#{repo_name}" }
+git_source(:gitlab) { |repo_name| "https://gitlab.com/#{repo_name}" }
+
+#### IMPORTANT #######################################################
+# Gemfile is for local development ONLY; Gemfile is NOT loaded in CI #
+####################################################### IMPORTANT ####
+
+# Include dependencies from shiftable.gemspec
 gemspec
 
-plugin "diffend"
-# Monitor is required for production realtime notifications
-gem "diffend-monitor", require: %w[diffend/monitor]
+gem "kettle-family", "~> 1.3", ">= 1.3.84"
 
-ruby_version = Gem::Version.new(RUBY_VERSION)
-minimum_version = ->(version) { ruby_version >= Gem::Version.new(version) && RUBY_ENGINE == "ruby" }
-actual_version = lambda do |major, minor|
-  actual = Gem::Version.new(ruby_version)
-  major == actual.segments[0] && minor == actual.segments[1] && RUBY_ENGINE == "ruby"
-end
-coverage = actual_version.call(2, 6)
-linting = minimum_version.call("2.6")
+# Local workspace dependency wiring for *_local.gemfile overrides
+gem "nomono", "~> 1.1", ">= 1.1.26", require: false # ruby >= 3.2.0
 
-if linting
-  gem "rubocop", "~> 1.22"
-  gem "rubocop-faker", "~> 1.1"
-  gem "rubocop-md", "~> 1.0"
-  gem "rubocop-minitest", "~> 0.15"
-  gem "rubocop-packaging", "~> 0.5"
-  gem "rubocop-performance", "~> 1.11"
-  gem "rubocop-rake", "~> 0.6"
-  gem "rubocop-rspec", "~> 2.5"
-  gem "rubocop-thread_safety", "~> 0.4"
-end
+# Templating and the StructuredMerge family share this modular Gemfile.
+# kettle-jem needs StructuredMerge to template, and kettle-changelog needs it at
+# runtime (ast-crispr-markdown-markly -> markdown-merge -> tree_haver), so the
+# test, lint, and release bundles resolve the family too. While the family is
+# only partially released, registry copies pin the last published version exactly
+# and cannot be satisfied alongside a local lockstep version, so a partial local
+# wiring fails version solving for every command in the bundle.
+#
+# (env-switched: STRUCTUREDMERGE_DEV=/path/to/structuredmerge/ruby/gems for local paths)
 
-if coverage
-  gem "codecov", "~> 0.6"
-  gem "simplecov", "~> 0.21"
-  gem "simplecov-cobertura", "~> 1.4"
-end
+eval_gemfile "gemfiles/modular/templating.gemfile" if
+  ENV.fetch("K_JEM_TEMPLATING", "false").casecmp("true").zero? ||
+    ENV.fetch("STRUCTUREDMERGE_DEV", "false").casecmp("false") != 0 ||
+    ENV.fetch("STRUCTUREDMERGE_CORE_DEV", "false").casecmp("false") != 0
+
+# Debugging
+eval_gemfile "gemfiles/modular/debug.gemfile"
+
+# Code Coverage (env-switched: KETTLE_DEV_DEV=true for local paths)
+eval_gemfile "gemfiles/modular/coverage.gemfile"
+
+# Linting
+eval_gemfile "gemfiles/modular/style.gemfile"
+
+# Documentation
+eval_gemfile "gemfiles/modular/documentation.gemfile"
+
+# Changelog release tooling (available on Ruby versions supported by kettle-changelog)
+eval_gemfile "gemfiles/modular/changelog.gemfile"
+
+# Optional
+eval_gemfile "gemfiles/modular/optional.gemfile"
+
+# Performance regression guards (Duel requires Ruby 3.4 or later)
+eval_gemfile "gemfiles/modular/duel.gemfile"
+
+### Std Lib Extracted Gems
+eval_gemfile "gemfiles/modular/x_std_libs.gemfile"
+
+# See unlocked_deps appraisal for more details on irb inclusion
+gem "irb", "~> 1.17" # ruby >= 2.7

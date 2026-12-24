@@ -3,10 +3,10 @@
 RSpec.describe LaserBlasterNPCRound do
   it_behaves_like "a shiftable collection" do
     let(:factory) { :blaster }
-    let(:shift_to) { create :blaster, :laser_npc_round_blaster }
-    let(:shift_from) { create :blaster, :laser_npc_round_blaster }
-    let(:existing_record) { create :blaster_round, :laser_npc, laser_blaster_npc_round_blaster: shift_to }
-    let(:to_be_shifted) { create :blaster_round, :laser_npc, laser_blaster_npc_round_blaster: shift_from }
+    let(:shift_to) { create(:blaster, :laser_npc_round_blaster) }
+    let(:shift_from) { create(:blaster, :laser_npc_round_blaster) }
+    let(:existing_record) { create(:blaster_round, :laser_npc, laser_blaster_npc_round_blaster: shift_to) }
+    let(:to_be_shifted) { create(:blaster_round, :laser_npc, laser_blaster_npc_round_blaster: shift_from) }
 
     describe "wrapper" do
       subject(:shift_cx) { described_class.shift_cx(shift_to: shift_to, shift_from: shift_from) }

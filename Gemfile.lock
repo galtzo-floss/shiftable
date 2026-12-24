@@ -1,0 +1,1314 @@
+GIT
+  remote: https://github.com/pboling/rubocop-packaging.git
+  revision: 3539ba858d379740d638566faee9e56b2b854145
+  ref: 3539ba858d379740d638566faee9e56b2b854145
+  specs:
+    rubocop-packaging (0.6.0)
+      lint_roller (~> 1.1.0)
+      rubocop (>= 1.72.1, < 2.0)
+
+PATH
+  remote: ../../kettle-dev/kettle-changelog
+  specs:
+    kettle-changelog (1.0.30)
+      ast-crispr-markdown-markly (>= 7.1.1, < 9)
+      kettle-dev (~> 3.1, >= 3.1.50)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-deps-floor
+  specs:
+    kettle-deps-floor (0.1.10)
+      kettle-changelog (~> 1.0, >= 1.0.30)
+      kettle-dev (~> 3.1, >= 3.1.50)
+      kettle-ndjson (~> 0.1, >= 0.1.32)
+      prism (>= 1.3)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-dev
+  specs:
+    kettle-dev (3.1.50)
+      emoji_regex (>= 15.0)
+      kettle-gha-pins (~> 0.3, >= 0.3.28)
+      kettle-ndjson (~> 0.1, >= 0.1.32)
+      kettle-rb (~> 0.1, >= 0.1.29)
+      kettle-test (~> 2.0, >= 2.0.37)
+      ruby-progressbar (~> 1.13)
+      tty-progressbar (~> 0.18)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-drift
+  specs:
+    kettle-drift (1.0.26)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-family
+  specs:
+    kettle-family (1.3.84)
+      ast-crispr (>= 7.1.11, < 9)
+      ast-crispr-ruby-prism (>= 7.1.10, < 9)
+      ast-crispr-toml (>= 7.1.11, < 9)
+      command_kit (~> 0.6)
+      command_kit-completion (~> 0.1)
+      kettle-changelog (~> 1.0, >= 1.0.30)
+      kettle-deps-floor (~> 0.1, >= 0.1.10)
+      kettle-dev (~> 3.1, >= 3.1.50)
+      kettle-gha-pins (~> 0.3, >= 0.3.28)
+      kettle-jem (~> 8.0, >= 8.0.5)
+      kettle-ndjson (~> 0.1, >= 0.1.32)
+      kettle-test (~> 2.0, >= 2.0.37)
+      psych-merge (>= 7.1.4, < 9)
+      toml-merge (>= 7.1.11, < 9)
+      tsort (~> 0.2)
+      tty-screen (~> 0.8)
+      unicode-display_width (~> 2.6)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-rb
+  specs:
+    kettle-rb (0.1.29)
+
+PATH
+  remote: ../../kettle-dev/kettle-soup-cover
+  specs:
+    kettle-soup-cover (3.0.23)
+      kettle-wash (~> 0.1, >= 0.1.17)
+      simplecov (>= 1.0)
+      simplecov-cobertura (>= 4.0)
+      simplecov-console (~> 0.9, >= 0.9.5)
+      simplecov-rcov (~> 0.3, >= 0.3.7)
+      simplecov_lcov_formatter (~> 0.9, >= 0.9.0)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-sponsors
+  specs:
+    kettle-sponsors (2.0.7)
+      ast-crispr (>= 7.1.22, < 9)
+      ast-crispr-markdown-markly (>= 7.1.22, < 9)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../kettle-dev/kettle-test
+  specs:
+    kettle-test (2.0.37)
+      appraisal2 (~> 3.0, >= 3.0.6)
+      backports (~> 3.0)
+      kettle-ndjson (~> 0.1, >= 0.1.30)
+      rspec (~> 3.0)
+      rspec-block_is_expected (~> 1.0, >= 1.0.6)
+      rspec-pending_for (~> 0.1, >= 0.1.20)
+      rspec-stubbed_env (~> 1.0, >= 1.0.21)
+      rspec_junit_formatter (~> 0.6)
+      silent_stream (~> 1.0, >= 1.0.12)
+      timecop-rspec (~> 1.0, >= 1.0.3)
+      turbo_tests2 (>= 4.0.2)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-crispr-markdown-markly
+  specs:
+    ast-crispr-markdown-markly (8.0.6)
+      ast-crispr (= 8.0.6)
+      markdown-merge (= 8.0.6)
+      markly-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-crispr-ruby-prism
+  specs:
+    ast-crispr-ruby-prism (8.0.6)
+      ast-crispr (= 8.0.6)
+      prism-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-crispr-toml
+  specs:
+    ast-crispr-toml (8.0.6)
+      ast-crispr (= 8.0.6)
+      toml-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-crispr-yaml-psych
+  specs:
+    ast-crispr-yaml-psych (8.0.6)
+      ast-crispr (= 8.0.6)
+      psych-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-crispr
+  specs:
+    ast-crispr (8.0.6)
+      ast-merge (= 8.0.6)
+      service_actor (~> 3.9)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-merge-git
+  specs:
+    ast-merge-git (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-merge
+  specs:
+    ast-merge (8.0.6)
+      benchmark
+      token-resolver (~> 2.0, >= 2.0.4)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ast-template
+  specs:
+    ast-template (8.0.6)
+      ast-merge (= 8.0.6)
+      token-resolver (~> 2.0, >= 2.0.10)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/bash-merge
+  specs:
+    bash-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/binary-merge
+  specs:
+    binary-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/citrus-toml-merge
+  specs:
+    citrus-toml-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      toml-merge (= 8.0.6)
+      toml-rb (~> 4.1)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/commonmarker-merge
+  specs:
+    commonmarker-merge (8.0.6)
+      commonmarker (~> 2.2)
+      markdown-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/config-merge
+  specs:
+    config-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/dotenv-merge
+  specs:
+    dotenv-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      plain-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/go-merge
+  specs:
+    go-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/html-merge
+  specs:
+    html-merge (8.0.6)
+      ast-crispr (= 8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/json-merge
+  specs:
+    json-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/kettle-jem
+  specs:
+    kettle-jem (8.0.9)
+      addressable (>= 2.8, < 3)
+      ast-crispr-markdown-markly (~> 8.0)
+      ast-crispr-ruby-prism (~> 8.0)
+      ast-merge (~> 8.0)
+      ast-template (~> 8.0, >= 8.0.3)
+      bash-merge (~> 8.0)
+      citrus-toml-merge (~> 8.0)
+      dotenv-merge (~> 8.0)
+      json-merge (~> 8.0)
+      kettle-changelog (~> 1.0, >= 1.0.30)
+      kettle-deps-floor (~> 0.1, >= 0.1.0)
+      kettle-dev (~> 3.1, >= 3.1.50)
+      kettle-gha-pins (~> 0.3, >= 0.3.14)
+      kettle-ndjson (~> 0.1, >= 0.1.13)
+      kettle-rb (~> 0.1, >= 0.1.19)
+      markdown-merge (~> 8.0)
+      markly-merge (~> 8.0)
+      parslet (~> 2.0)
+      prism-merge (~> 8.0)
+      psych-merge (~> 8.0)
+      rbs (>= 3.10)
+      rbs-merge (~> 8.0)
+      ruby-merge (~> 8.0)
+      token-resolver (~> 2.0, >= 2.0.20)
+      toml-merge (~> 8.0)
+      toml-rb (~> 4.2)
+      tree_haver (~> 8.0)
+      version_gem (~> 1.1, >= 1.1.19)
+      yaml-merge (~> 8.0)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/kramdown-merge
+  specs:
+    kramdown-merge (8.0.6)
+      kramdown (~> 2.5)
+      markdown-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/markdown-merge
+  specs:
+    markdown-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/markly-merge
+  specs:
+    markly-merge (8.0.6)
+      markdown-merge (= 8.0.6)
+      markly (~> 0.9)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/parslet-toml-merge
+  specs:
+    parslet-toml-merge (8.0.6)
+      toml (~> 0.3)
+      toml-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/plain-merge
+  specs:
+    plain-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/prism-merge
+  specs:
+    prism-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      prism (~> 2.1)
+      ruby-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/psych-merge
+  specs:
+    psych-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+      yaml-merge (= 8.0.6)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/rbs-merge
+  specs:
+    rbs-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      rbs (>= 3.10)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/ruby-merge
+  specs:
+    ruby-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/rust-merge
+  specs:
+    rust-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/smorg-rb
+  specs:
+    smorg-rb (8.0.6)
+      ast-merge (= 8.0.6)
+      ast-merge-git (= 8.0.6)
+      bash-merge (= 8.0.6)
+      diff-lcs (~> 1.5)
+      dotenv-merge (= 8.0.6)
+      go-merge (= 8.0.6)
+      html-merge (= 8.0.6)
+      json-merge (= 8.0.6)
+      kettle-jem (>= 7.1.28, < 9)
+      markdown-merge (= 8.0.6)
+      plain-merge (= 8.0.6)
+      prism-merge (= 8.0.6)
+      psych-merge (= 8.0.6)
+      rbs-merge (= 8.0.6)
+      rust-merge (= 8.0.6)
+      toml-merge (= 8.0.6)
+      typescript-merge (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/toml-merge
+  specs:
+    toml-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/tree_haver
+  specs:
+    tree_haver (8.0.6)
+      citrus (~> 3.0)
+      parslet (~> 2.0)
+      structuredmerge-core (~> 0.5)
+      tree_sitter_language_pack (>= 1.17.0, < 3)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/typescript-merge
+  specs:
+    typescript-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/yaml-merge
+  specs:
+    yaml-merge (8.0.6)
+      ast-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/ruby/gems/zip-merge
+  specs:
+    zip-merge (8.0.6)
+      binary-merge (= 8.0.6)
+      tree_haver (= 8.0.6)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../../structuredmerge/structuredmerge/packages/ruby
+  specs:
+    structuredmerge-core (0.6.0)
+      rb_sys (>= 0.9.130, < 0.10)
+      sorbet-runtime (~> 0.6)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../turbo_tests2
+  specs:
+    turbo_tests2 (4.0.4)
+      kettle-ndjson (~> 0.1, >= 0.1.24)
+      rspec (>= 3.10)
+      runtime_groups (~> 0.1, >= 0.1.6)
+      version_gem (~> 1.1, >= 1.1.17)
+
+PATH
+  remote: ../yard-fence
+  specs:
+    yard-fence (0.9.14)
+      rdoc (>= 6.11, < 9)
+      version_gem (~> 1.1, >= 1.1.19)
+      yard (~> 0.9, >= 0.9.37)
+
+PATH
+  remote: ../yard-galtzo
+  specs:
+    yard-galtzo (0.1.1)
+      version_gem (~> 1.1, >= 1.1.17)
+      yard (>= 0.9.34, < 1.0)
+
+PATH
+  remote: ../yard-timekeeper
+  specs:
+    yard-timekeeper (0.2.13)
+      version_gem (~> 1.1, >= 1.1.19)
+
+PATH
+  remote: ../yard-yaml
+  specs:
+    yard-yaml (0.2.7)
+      version_gem (~> 1.1, >= 1.1.19)
+      yaml-converter (~> 0.2)
+
+PATH
+  remote: .
+  specs:
+    shiftable (0.7.0)
+      activerecord (>= 5)
+      version_gem (~> 1.1, >= 1.1.19)
+
+GEM
+  remote: https://gem.coop/
+  specs:
+    activemodel (8.1.4.1)
+      activesupport (= 8.1.4.1)
+    activerecord (8.1.4.1)
+      activemodel (= 8.1.4.1)
+      activesupport (= 8.1.4.1)
+      timeout (>= 0.4.0)
+    activerecord-transactionable (3.0.5)
+      activemodel (>= 5.2.8.1)
+      activerecord (>= 5.2.8.1)
+      version_gem (~> 1.1, >= 1.1.17)
+    activesupport (8.1.4.1)
+      base64
+      bigdecimal
+      concurrent-ruby (~> 1.0, >= 1.3.1)
+      connection_pool (>= 2.2.5)
+      drb
+      i18n (>= 1.6, < 2)
+      json
+      logger (>= 1.4.2)
+      minitest (>= 5.1)
+      securerandom (>= 0.3)
+      tzinfo (~> 2.0, >= 2.0.5)
+      uri (>= 0.13.1)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
+    anonymous_loader (0.1.7)
+      version_gem (~> 1.1, >= 1.1.19)
+    ansi (1.6.1)
+      logger
+    appraisal2 (3.2.9)
+      bundler (>= 1.17.3)
+      rake (>= 10)
+      thor (>= 0.14)
+    appraisal2-rubocop (1.0.8)
+      appraisal2 (>= 3.2.9)
+      rubocop (>= 1.0)
+      version_gem (~> 1.1, >= 1.1.17)
+    ast (2.4.3)
+    backports (3.25.3)
+    base64 (0.3.0)
+    benchmark (0.5.0)
+    benchmark-malloc (0.2.0)
+    benchmark-perf (0.6.0)
+    benchmark-trend (0.4.0)
+    bigdecimal (4.1.4)
+    bundler-audit (0.9.3)
+      bundler (>= 1.2.0)
+      thor (~> 1.0)
+    cgi (0.5.2)
+    citrus (3.0.2)
+    cmdparse (3.0.7)
+    colsole (1.0.1)
+    command_kit (0.6.0)
+    command_kit-completion (0.3.0)
+      command_kit (~> 0.1)
+      completely (~> 0.6)
+    commonmarker (2.10.1)
+      rb_sys (~> 0.9)
+    commonmarker (2.10.1-aarch64-linux)
+    commonmarker (2.10.1-aarch64-linux-musl)
+    commonmarker (2.10.1-arm-linux-gnu)
+    commonmarker (2.10.1-arm-linux-musl)
+    commonmarker (2.10.1-arm64-darwin)
+    commonmarker (2.10.1-x86_64-linux)
+    commonmarker (2.10.1-x86_64-linux-musl)
+    completely (0.8.0)
+      colsole (~> 1.0.0)
+      erb
+      mister_bin (~> 0.7)
+    concurrent-ruby (1.3.8)
+    connection_pool (3.0.3)
+    database_cleaner-active_record (2.2.2)
+      activerecord (>= 5.a)
+      database_cleaner-core (~> 2.0)
+    database_cleaner-core (2.1.0)
+    debug (1.13.3)
+      irb (~> 1.17)
+      reline (>= 0.3.8)
+    delegate (0.7.0)
+    diff-lcs (1.6.2)
+    diffy (3.4.4)
+    docopt_ng (0.7.1)
+    drb (2.3.2)
+    dry-configurable (1.4.1)
+      dry-core (~> 1.0)
+      zeitwerk (~> 2.6)
+    dry-core (1.2.0)
+      concurrent-ruby (~> 1.0)
+      logger
+      zeitwerk (~> 2.6)
+    dry-inflector (1.3.1)
+    dry-initializer (3.2.0)
+    dry-logic (1.6.1)
+      bigdecimal
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.1)
+      zeitwerk (~> 2.6)
+    dry-schema (1.17.0)
+      concurrent-ruby (~> 1.0)
+      dry-configurable (~> 1.0, >= 1.0.1)
+      dry-core (~> 1.1)
+      dry-initializer (~> 3.2)
+      dry-logic (~> 1.6)
+      dry-types (~> 1.9, >= 1.9.1)
+      zeitwerk (~> 2.6)
+    dry-types (1.9.2)
+      bigdecimal (>= 3.0)
+      concurrent-ruby (~> 1.0)
+      dry-core (~> 1.0)
+      dry-inflector (~> 1.0)
+      dry-logic (~> 1.4)
+      zeitwerk (~> 2.6)
+    duel (0.5.0)
+      fiddle (~> 1.1)
+      prism (>= 1, < 3)
+    emoji_regex (15.0.0)
+    erb (6.1.0)
+    factory_bot (6.7.0)
+      activesupport (>= 7.0.0)
+    faker (2.23.0)
+      i18n (>= 1.8.11, < 2)
+    fiddle (1.1.9)
+    gem_bench (2.0.8)
+      bundler (>= 1.14)
+      version_gem (~> 1.1, >= 1.1.17)
+    geom2d (0.5.0)
+    gitmoji-regex (2.0.19)
+      version_gem (~> 1.1, >= 1.1.17)
+    hexapdf (1.13.0)
+      cmdparse (~> 3.0, >= 3.0.3)
+      geom2d (~> 0.4, >= 0.4.1)
+      openssl (>= 2.2.1)
+      stringio (>= 3.0.8)
+      strscan (>= 3.1.2)
+    i18n (1.15.2)
+      concurrent-ruby (~> 1.0)
+    io-console (0.9.6)
+    irb (1.19.0)
+      pp (>= 0.6.0)
+      prism (>= 1.3.0)
+      rdoc (>= 4.0.0)
+      reline (>= 0.4.2)
+    json (3.3.2)
+    kettle-gha-pins (0.3.28)
+      kettle-ndjson (~> 0.1, >= 0.1.23)
+      ruby-progressbar (~> 1.13)
+      tty-progressbar (~> 0.18)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-ndjson (0.1.32)
+      version_gem (~> 1.1, >= 1.1.17)
+    kettle-wash (0.1.21)
+      version_gem (~> 1.1, >= 1.1.17)
+    kramdown (2.6.1)
+      rexml (>= 3.4.4)
+    kramdown-parser-gfm (1.1.0)
+      kramdown (~> 2.0)
+    language_server-protocol (3.17.0.6)
+    lint_roller (1.1.0)
+    logger (1.7.0)
+    markly (0.19.0)
+    mini_portile2 (2.8.9)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
+    mister_bin (0.9.0)
+      colsole (~> 1.0.0)
+      docopt_ng (~> 0.7.1)
+      reline (~> 0.6)
+    mutex_m (0.3.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
+    nokogiri (1.19.7-aarch64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.7-aarch64-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.19.7-arm-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.7-arm-linux-musl)
+      racc (~> 1.4)
+    nokogiri (1.19.7-arm64-darwin)
+      racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-gnu)
+      racc (~> 1.4)
+    nokogiri (1.19.7-x86_64-linux-musl)
+      racc (~> 1.4)
+    nomono (1.1.26)
+      version_gem (~> 1.1, >= 1.1.17)
+    openssl (4.1.0)
+    ostruct (0.6.3)
+    parallel (1.28.0)
+    parser (3.3.14.0)
+      ast (~> 2.4.1)
+      racc
+    parslet (2.0.0)
+    pp (0.6.4)
+      prettyprint
+    prettyprint (0.2.1)
+    prism (2.3.0)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-aarch64-linux-musl)
+    prism (2.3.0-arm-linux-gnu)
+    prism (2.3.0-arm-linux-musl)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
+    prism (2.3.0-x86_64-linux-musl)
+    public_suffix (7.1.0)
+    racc (1.8.1)
+    rainbow (3.1.1)
+    rake (13.4.2)
+    rake-compiler-dock (1.12.0)
+    rb_sys (0.9.130)
+      rake-compiler-dock (= 1.12.0)
+    rbs (4.4.0)
+      logger
+      prism (>= 1.6.0)
+      tsort
+    rdoc (8.2.0)
+      erb
+      prism (>= 1.6.0)
+      rbs (>= 4.0.0)
+      tsort
+    reek (6.6.0)
+      dry-schema (~> 1.13)
+      logger (~> 1.6)
+      parser (~> 3.3.0)
+      rainbow (~> 3.0)
+      rexml (~> 3.1)
+    regexp_parser (2.13.4)
+    reline (0.8.0)
+      io-console (~> 0.9)
+    require_bench (1.0.6)
+      version_gem (>= 1.1.3, < 4)
+    rexml (3.5.2)
+    rspec (3.13.2)
+      rspec-core (~> 3.13.0)
+      rspec-expectations (~> 3.13.0)
+      rspec-mocks (~> 3.13.0)
+    rspec-benchmark (0.6.0)
+      benchmark-malloc (~> 0.2)
+      benchmark-perf (~> 0.6)
+      benchmark-trend (~> 0.4)
+      rspec (>= 3.0)
+    rspec-block_is_expected (1.0.6)
+    rspec-core (3.13.7)
+      rspec-support (~> 3.13.0)
+    rspec-expectations (3.13.6)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-mocks (3.13.9)
+      diff-lcs (>= 1.2.0, < 2.0)
+      rspec-support (~> 3.13.0)
+    rspec-pending_for (0.1.31)
+      rspec-core (~> 3.0)
+      ruby_engine (~> 2.0)
+      ruby_version (~> 1.0)
+    rspec-stubbed_env (1.0.21)
+    rspec-support (3.13.8)
+    rspec_junit_formatter (0.8.0)
+      rspec-core (>= 3.13, < 4)
+    rubocop (1.91.0)
+      json (>= 2.3)
+      language_server-protocol (~> 3.17.0.2)
+      lint_roller (~> 1.1.0)
+      parallel (>= 1.10)
+      parser (>= 3.3.0.2)
+      rainbow (>= 2.2.2, < 4.0)
+      regexp_parser (>= 2.9.3, < 3.0)
+      rubocop-ast (>= 1.49.0, < 2.0)
+      ruby-progressbar (~> 1.7)
+      unicode-display_width (>= 2.4.0, < 4.0)
+    rubocop-ast (1.54.0)
+      ast (~> 2.4)
+      parser (>= 3.3.7.2)
+      prism (>= 1.7)
+      racc
+    rubocop-capybara (2.23.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.81)
+    rubocop-env (0.1.0)
+      rubocop
+    rubocop-factory_bot (2.28.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.72, >= 1.72.1)
+    rubocop-gradual (0.4.0)
+      benchmark
+      diff-lcs (>= 1.2.0, < 2.0)
+      diffy (~> 3.0)
+      parallel (~> 1.10)
+      rainbow (>= 2.2.2, < 4.0)
+      rubocop (~> 1.0)
+    rubocop-lts (14.3.3)
+      rubocop-ruby2_5 (~> 3.0, >= 3.0.7)
+      standard-rubocop-lts (~> 2.0, >= 2.0.13)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-lts-rspec (1.0.8)
+      rubocop (~> 1.84, >= 1.84.2)
+      rubocop-env (~> 0.1, >= 0.1.0)
+      rubocop-factory_bot (~> 2.28, >= 2.28.0)
+      rubocop-rspec (~> 3.9, >= 3.9.0)
+      rubocop-rspec-extra (~> 0.3, >= 0.3.0)
+      standard (~> 1.54, >= 1.54.0)
+      standard-rspec (~> 0.5, >= 0.5.0)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-lts-ruby (0.1.7)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1, < 2.0)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-md (2.0.4)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1)
+    rubocop-minitest (0.41.0)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.89.0, < 2.0)
+      rubocop-ast (>= 1.38.0, < 2.0)
+    rubocop-on-rbs (2.2.0)
+      lint_roller (~> 1.1)
+      rbs (~> 4.0)
+      rubocop (>= 1.72.1, < 2.0)
+    rubocop-performance (1.26.1)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.75.0, < 2.0)
+      rubocop-ast (>= 1.47.1, < 2.0)
+    rubocop-rake (0.7.1)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1)
+    rubocop-rspec (3.10.2)
+      lint_roller (~> 1.1)
+      regexp_parser (>= 2.0)
+      rubocop (~> 1.86, >= 1.86.2)
+    rubocop-rspec-extra (0.3.0)
+      lint_roller (~> 1.1)
+      rubocop (>= 1.72.1, < 2.0)
+    rubocop-rspec_rails (2.34.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.89)
+      rubocop-rspec (~> 3.5)
+    rubocop-ruby2_5 (3.0.9)
+      rubocop-gradual (~> 0.3, >= 0.3.6)
+      rubocop-md (~> 2.0, >= 2.0.4)
+      rubocop-rake (~> 0.7, >= 0.7.1)
+      rubocop-thread_safety (~> 0.7, >= 0.7.3)
+      standard-rubocop-lts (~> 2.0, >= 2.0.15)
+      version_gem (~> 1.1, >= 1.1.15)
+    rubocop-thread_safety (0.8.0)
+      lint_roller (~> 1.1)
+      rubocop (~> 1.89)
+      rubocop-ast (>= 1.44.0, < 2.0)
+    ruby-progressbar (1.13.0)
+    ruby_engine (2.0.3)
+    ruby_version (1.0.3)
+    runtime_groups (0.1.7)
+      version_gem (~> 1.1, >= 1.1.17)
+    securerandom (0.4.1)
+    service_actor (3.9.4)
+      zeitwerk (>= 1.0)
+    silent_stream (1.0.14)
+      logger (~> 1.2)
+      version_gem (>= 1.1.8, < 3)
+    simplecov (1.3.3)
+    simplecov-cobertura (4.0.0)
+      rexml
+      simplecov (~> 1.0)
+    simplecov-console (0.9.5)
+      ansi
+      simplecov
+      terminal-table
+    simplecov-rcov (0.3.7)
+      simplecov (>= 0.4.1)
+    simplecov_lcov_formatter (0.9.0)
+      simplecov (>= 0.18)
+    sorbet-runtime (0.6.13807)
+    sqlite3 (1.7.3)
+      mini_portile2 (~> 2.8.0)
+    stackprof (0.2.28)
+    standard (1.57.0)
+      language_server-protocol (~> 3.17.0.2)
+      lint_roller (~> 1.0)
+      rubocop (~> 1.91.0)
+      standard-custom (~> 1.0.0)
+      standard-performance (~> 1.8)
+    standard-custom (1.0.2)
+      lint_roller (~> 1.0)
+      rubocop (~> 1.50)
+    standard-performance (1.9.0)
+      lint_roller (~> 1.1)
+      rubocop-performance (~> 1.26.0)
+    standard-rspec (0.5.1)
+      lint_roller (>= 1.0)
+      rubocop-capybara (~> 2.23)
+      rubocop-factory_bot (~> 2.27)
+      rubocop-rspec (~> 3.9)
+      rubocop-rspec_rails (~> 2.31)
+    standard-rubocop-lts (2.0.15)
+      rubocop-lts-ruby (~> 0.1, >= 0.1.4)
+      standard (~> 1.54, >= 1.54.0)
+      standard-custom (~> 1.0, >= 1.0.2)
+      standard-performance (~> 1.9, >= 1.9.0)
+      version_gem (~> 1.1, >= 1.1.15)
+    stone_checksums (1.0.13)
+      version_gem (~> 1.1, >= 1.1.17)
+    stringio (3.2.3)
+    strings-ansi (0.2.0)
+    strscan (3.2.1)
+    terminal-table (4.1.0)
+      unicode-display_width (>= 1.1.1, < 4)
+    thor (1.5.0)
+    timecop (0.9.12)
+    timecop-rspec (1.0.4)
+      delegate (~> 0.1)
+      rspec (~> 3.0)
+      timecop (>= 0.7, < 1)
+    timeout (0.6.1)
+    token-resolver (2.0.25)
+      parslet (~> 2.0)
+      version_gem (~> 1.1, >= 1.1.17)
+    toml (0.3.0)
+      parslet (>= 1.8.0, < 3.0.0)
+    toml-rb (4.2.2)
+      citrus (~> 3.0, > 3.0)
+      racc (~> 1.7)
+    tree_sitter_language_pack (2.2.0)
+      rb_sys (>= 0.9.130, < 0.10)
+      sorbet-runtime (~> 0.6)
+    tree_sitter_language_pack (2.2.0-aarch64-linux)
+      sorbet-runtime (~> 0.6)
+    tree_sitter_language_pack (2.2.0-arm64-darwin)
+      sorbet-runtime (~> 0.6)
+    tree_sitter_language_pack (2.2.0-x86_64-linux)
+      sorbet-runtime (~> 0.6)
+    tsort (0.2.0)
+    tty-cursor (0.7.1)
+    tty-progressbar (0.18.3)
+      strings-ansi (~> 0.2)
+      tty-cursor (~> 0.7)
+      tty-screen (~> 0.8)
+      unicode-display_width (>= 1.6, < 3.0)
+    tty-screen (0.8.2)
+    tzinfo (2.0.6)
+      concurrent-ruby (~> 1.0)
+    unicode-display_width (2.6.0)
+    uri (1.1.4)
+    version_gem (1.1.19)
+    webrick (1.9.2)
+    yaml-converter (0.2.10)
+      hexapdf (>= 1.8, < 2)
+      kramdown (>= 2.4, < 3)
+      kramdown-parser-gfm (~> 1.1)
+      version_gem (~> 1.1, >= 1.1.17)
+    yard (0.9.47)
+    yard-junk (0.1.0)
+      benchmark
+      ostruct
+      rainbow
+      yard
+    yard-lint (1.15.0)
+      yard (~> 0.9)
+      zeitwerk (~> 2.6)
+    yard-relative_markdown_links (0.6.0)
+      nokogiri (>= 1.14.3, < 2)
+    zeitwerk (2.8.3)
+
+PLATFORMS
+  aarch64-linux-gnu
+  aarch64-linux-musl
+  arm-linux-gnu
+  arm-linux-musl
+  arm64-darwin
+  ruby
+  x86_64-linux
+  x86_64-linux-gnu
+  x86_64-linux-musl
+
+DEPENDENCIES
+  activerecord-transactionable (>= 3)
+  addressable (>= 2.10.0, < 3)
+  anonymous_loader (~> 0.1, >= 0.1.7)
+  appraisal2 (~> 3.2, >= 3.2.9)
+  appraisal2-rubocop (~> 1.0, >= 1.0.8)
+  ast-crispr!
+  ast-crispr-markdown-markly!
+  ast-crispr-ruby-prism!
+  ast-crispr-toml!
+  ast-crispr-yaml-psych!
+  ast-merge!
+  ast-merge-git!
+  ast-template!
+  bash-merge!
+  benchmark (~> 0.5, >= 0.5.0)
+  binary-merge!
+  bundler-audit (~> 0.9.3)
+  cgi (~> 0.5)
+  citrus-toml-merge!
+  commonmarker-merge!
+  config-merge!
+  database_cleaner-active_record (~> 2.0)
+  debug (>= 1.13.3)
+  dotenv-merge!
+  duel (~> 0.5, >= 0.5.0)
+  erb (~> 6.0, >= 6.0.7)
+  factory_bot (~> 6.2)
+  faker (~> 2.19)
+  gem_bench (~> 2.0, >= 2.0.8)
+  gitmoji-regex (~> 2.0, >= 2.0.19)
+  go-merge!
+  html-merge!
+  irb (~> 1.17)
+  json-merge!
+  kettle-changelog!
+  kettle-deps-floor!
+  kettle-dev (~> 3.1, >= 3.1.50)!
+  kettle-drift!
+  kettle-family (~> 1.3, >= 1.3.84)!
+  kettle-jem!
+  kettle-rb!
+  kettle-soup-cover!
+  kettle-sponsors!
+  kettle-test (~> 2.0, >= 2.0.37)!
+  kramdown (~> 2.6, >= 2.6.1)
+  kramdown-merge!
+  kramdown-parser-gfm (~> 1.1)
+  markdown-merge!
+  markly-merge!
+  mutex_m (~> 0.2)
+  nomono (~> 1.1, >= 1.1.26)
+  ostruct (~> 0.6, >= 0.6.1)
+  parslet-toml-merge!
+  plain-merge!
+  prism-merge!
+  psych-merge!
+  rake (~> 13.0)
+  rbs (>= 4.4.0)
+  rbs-merge!
+  reek (~> 6.6, >= 6.6.0)
+  require_bench (~> 1.0, >= 1.0.6)
+  rspec (~> 3.10)
+  rspec-benchmark (~> 0.6)
+  rspec-block_is_expected (~> 1.0)
+  rubocop-gradual (~> 0.4, >= 0.4.0)
+  rubocop-lts (~> 14.3, >= 14.3.3)
+  rubocop-lts-rspec (~> 1.0, >= 1.0.8)
+  rubocop-minitest (~> 0.41, >= 0.41.0)
+  rubocop-on-rbs (~> 2.2, >= 2.2.0)
+  rubocop-packaging!
+  rubocop-ruby2_5 (~> 3.0, >= 3.0.7)
+  ruby-merge!
+  ruby-progressbar (~> 1.13)
+  rust-merge!
+  shiftable!
+  silent_stream (~> 1)
+  smorg-rb!
+  sqlite3 (~> 1)
+  stackprof (~> 0.2, >= 0.2.28)
+  standard (~> 1.57, >= 1.57.0)
+  stone_checksums (~> 1.0, >= 1.0.13)
+  stringio (>= 3.2.0)
+  structuredmerge-core!
+  toml-merge!
+  tree_haver!
+  turbo_tests2 (~> 4.0, >= 4.0.4)!
+  typescript-merge!
+  webrick (~> 1.9)
+  yaml-converter (~> 0.2, >= 0.2.10)
+  yaml-merge!
+  yard (>= 0.9.20)
+  yard-fence!
+  yard-galtzo!
+  yard-junk (~> 0.1, >= 0.1.0)
+  yard-lint (~> 1.15, >= 1.15.0)
+  yard-relative_markdown_links (~> 0.6)
+  yard-timekeeper!
+  yard-yaml!
+  zip-merge!
+
+CHECKSUMS
+  activemodel (8.1.4.1)
+  activerecord (8.1.4.1)
+  activerecord-transactionable (3.0.5)
+  activesupport (8.1.4.1)
+  addressable (2.10.0)
+  anonymous_loader (0.1.7)
+  ansi (1.6.1)
+  appraisal2 (3.2.9)
+  appraisal2-rubocop (1.0.8)
+  ast (2.4.3)
+  ast-crispr (8.0.6)
+  ast-crispr-markdown-markly (8.0.6)
+  ast-crispr-ruby-prism (8.0.6)
+  ast-crispr-toml (8.0.6)
+  ast-crispr-yaml-psych (8.0.6)
+  ast-merge (8.0.6)
+  ast-merge-git (8.0.6)
+  ast-template (8.0.6)
+  backports (3.25.3)
+  base64 (0.3.0)
+  bash-merge (8.0.6)
+  benchmark (0.5.0)
+  benchmark-malloc (0.2.0)
+  benchmark-perf (0.6.0)
+  benchmark-trend (0.4.0)
+  bigdecimal (4.1.4)
+  binary-merge (8.0.6)
+  bundler (4.1.4) sha256=06422046a19bb67b046795d744a662f01d03a7c5e8ef44afbc3431f31c8dee2f
+  bundler-audit (0.9.3)
+  cgi (0.5.2)
+  citrus (3.0.2)
+  citrus-toml-merge (8.0.6)
+  cmdparse (3.0.7)
+  colsole (1.0.1)
+  command_kit (0.6.0)
+  command_kit-completion (0.3.0)
+  commonmarker (2.10.1)
+  commonmarker (2.10.1-aarch64-linux)
+  commonmarker (2.10.1-aarch64-linux-musl)
+  commonmarker (2.10.1-arm-linux-gnu)
+  commonmarker (2.10.1-arm-linux-musl)
+  commonmarker (2.10.1-arm64-darwin)
+  commonmarker (2.10.1-x86_64-linux)
+  commonmarker (2.10.1-x86_64-linux-musl)
+  commonmarker-merge (8.0.6)
+  completely (0.8.0)
+  concurrent-ruby (1.3.8)
+  config-merge (8.0.6)
+  connection_pool (3.0.3)
+  database_cleaner-active_record (2.2.2)
+  database_cleaner-core (2.1.0)
+  debug (1.13.3)
+  delegate (0.7.0)
+  diff-lcs (1.6.2)
+  diffy (3.4.4)
+  docopt_ng (0.7.1)
+  dotenv-merge (8.0.6)
+  drb (2.3.2)
+  dry-configurable (1.4.1)
+  dry-core (1.2.0)
+  dry-inflector (1.3.1)
+  dry-initializer (3.2.0)
+  dry-logic (1.6.1)
+  dry-schema (1.17.0)
+  dry-types (1.9.2)
+  duel (0.5.0)
+  emoji_regex (15.0.0)
+  erb (6.1.0)
+  factory_bot (6.7.0)
+  faker (2.23.0)
+  fiddle (1.1.9)
+  gem_bench (2.0.8)
+  geom2d (0.5.0)
+  gitmoji-regex (2.0.19)
+  go-merge (8.0.6)
+  hexapdf (1.13.0)
+  html-merge (8.0.6)
+  i18n (1.15.2)
+  io-console (0.9.6)
+  irb (1.19.0)
+  json (3.3.2)
+  json-merge (8.0.6)
+  kettle-changelog (1.0.30)
+  kettle-deps-floor (0.1.10)
+  kettle-dev (3.1.50)
+  kettle-drift (1.0.26)
+  kettle-family (1.3.84)
+  kettle-gha-pins (0.3.28)
+  kettle-jem (8.0.9)
+  kettle-ndjson (0.1.32)
+  kettle-rb (0.1.29)
+  kettle-soup-cover (3.0.23)
+  kettle-sponsors (2.0.7)
+  kettle-test (2.0.37)
+  kettle-wash (0.1.21)
+  kramdown (2.6.1)
+  kramdown-merge (8.0.6)
+  kramdown-parser-gfm (1.1.0)
+  language_server-protocol (3.17.0.6)
+  lint_roller (1.1.0)
+  logger (1.7.0)
+  markdown-merge (8.0.6)
+  markly (0.19.0)
+  markly-merge (8.0.6)
+  mini_portile2 (2.8.9)
+  minitest (6.1.0)
+  mister_bin (0.9.0)
+  mutex_m (0.3.0)
+  nokogiri (1.19.7)
+  nokogiri (1.19.7-aarch64-linux-gnu)
+  nokogiri (1.19.7-aarch64-linux-musl)
+  nokogiri (1.19.7-arm-linux-gnu)
+  nokogiri (1.19.7-arm-linux-musl)
+  nokogiri (1.19.7-arm64-darwin)
+  nokogiri (1.19.7-x86_64-linux-gnu)
+  nokogiri (1.19.7-x86_64-linux-musl)
+  nomono (1.1.26)
+  openssl (4.1.0)
+  ostruct (0.6.3)
+  parallel (1.28.0)
+  parser (3.3.14.0)
+  parslet (2.0.0)
+  parslet-toml-merge (8.0.6)
+  plain-merge (8.0.6)
+  pp (0.6.4)
+  prettyprint (0.2.1)
+  prism (2.3.0)
+  prism (2.3.0-aarch64-linux-gnu)
+  prism (2.3.0-aarch64-linux-musl)
+  prism (2.3.0-arm-linux-gnu)
+  prism (2.3.0-arm-linux-musl)
+  prism (2.3.0-arm64-darwin)
+  prism (2.3.0-x86_64-linux-gnu)
+  prism (2.3.0-x86_64-linux-musl)
+  prism-merge (8.0.6)
+  psych-merge (8.0.6)
+  public_suffix (7.1.0)
+  racc (1.8.1)
+  rainbow (3.1.1)
+  rake (13.4.2)
+  rake-compiler-dock (1.12.0)
+  rb_sys (0.9.130)
+  rbs (4.4.0)
+  rbs-merge (8.0.6)
+  rdoc (8.2.0)
+  reek (6.6.0)
+  regexp_parser (2.13.4)
+  reline (0.8.0)
+  require_bench (1.0.6)
+  rexml (3.5.2)
+  rspec (3.13.2)
+  rspec-benchmark (0.6.0)
+  rspec-block_is_expected (1.0.6)
+  rspec-core (3.13.7)
+  rspec-expectations (3.13.6)
+  rspec-mocks (3.13.9)
+  rspec-pending_for (0.1.31)
+  rspec-stubbed_env (1.0.21)
+  rspec-support (3.13.8)
+  rspec_junit_formatter (0.8.0)
+  rubocop (1.91.0)
+  rubocop-ast (1.54.0)
+  rubocop-capybara (2.23.0)
+  rubocop-env (0.1.0)
+  rubocop-factory_bot (2.28.0)
+  rubocop-gradual (0.4.0)
+  rubocop-lts (14.3.3)
+  rubocop-lts-rspec (1.0.8)
+  rubocop-lts-ruby (0.1.7)
+  rubocop-md (2.0.4)
+  rubocop-minitest (0.41.0)
+  rubocop-on-rbs (2.2.0)
+  rubocop-packaging (0.6.0)
+  rubocop-performance (1.26.1)
+  rubocop-rake (0.7.1)
+  rubocop-rspec (3.10.2)
+  rubocop-rspec-extra (0.3.0)
+  rubocop-rspec_rails (2.34.0)
+  rubocop-ruby2_5 (3.0.9)
+  rubocop-thread_safety (0.8.0)
+  ruby-merge (8.0.6)
+  ruby-progressbar (1.13.0)
+  ruby_engine (2.0.3)
+  ruby_version (1.0.3)
+  runtime_groups (0.1.7)
+  rust-merge (8.0.6)
+  securerandom (0.4.1)
+  service_actor (3.9.4)
+  shiftable (0.7.0)
+  silent_stream (1.0.14)
+  simplecov (1.3.3)
+  simplecov-cobertura (4.0.0)
+  simplecov-console (0.9.5)
+  simplecov-rcov (0.3.7)
+  simplecov_lcov_formatter (0.9.0)
+  smorg-rb (8.0.6)
+  sorbet-runtime (0.6.13807)
+  sqlite3 (1.7.3)
+  stackprof (0.2.28)
+  standard (1.57.0)
+  standard-custom (1.0.2)
+  standard-performance (1.9.0)
+  standard-rspec (0.5.1)
+  standard-rubocop-lts (2.0.15)
+  stone_checksums (1.0.13)
+  stringio (3.2.3)
+  strings-ansi (0.2.0)
+  strscan (3.2.1)
+  structuredmerge-core (0.6.0)
+  terminal-table (4.1.0)
+  thor (1.5.0)
+  timecop (0.9.12)
+  timecop-rspec (1.0.4)
+  timeout (0.6.1)
+  token-resolver (2.0.25)
+  toml (0.3.0)
+  toml-merge (8.0.6)
+  toml-rb (4.2.2)
+  tree_haver (8.0.6)
+  tree_sitter_language_pack (2.2.0)
+  tree_sitter_language_pack (2.2.0-aarch64-linux)
+  tree_sitter_language_pack (2.2.0-arm64-darwin)
+  tree_sitter_language_pack (2.2.0-x86_64-linux)
+  tsort (0.2.0)
+  tty-cursor (0.7.1)
+  tty-progressbar (0.18.3)
+  tty-screen (0.8.2)
+  turbo_tests2 (4.0.4)
+  typescript-merge (8.0.6)
+  tzinfo (2.0.6)
+  unicode-display_width (2.6.0)
+  uri (1.1.4)
+  version_gem (1.1.19)
+  webrick (1.9.2)
+  yaml-converter (0.2.10)
+  yaml-merge (8.0.6)
+  yard (0.9.47)
+  yard-fence (0.9.14)
+  yard-galtzo (0.1.1)
+  yard-junk (0.1.0)
+  yard-lint (1.15.0)
+  yard-relative_markdown_links (0.6.0)
+  yard-timekeeper (0.2.13)
+  yard-yaml (0.2.7)
+  zeitwerk (2.8.3)
+  zip-merge (8.0.6)
+
+BUNDLED WITH
+  4.1.4

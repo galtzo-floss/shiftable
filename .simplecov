@@ -1,5 +1,11 @@
 # frozen_string_literal: true
 
+# kettle-jem:freeze
+# To retain chunks of comments & code during shiftable templating:
+# Wrap custom sections with freeze markers (e.g., as above and below this comment chunk).
+# shiftable will then preserve content between those markers across template runs.
+# kettle-jem:unfreeze
+
 ruby_version = Gem::Version.new(RUBY_VERSION)
 actual_version = lambda do |major, minor|
   actual = Gem::Version.new(ruby_version)
@@ -12,7 +18,7 @@ if coverage
   require "simplecov_json_formatter"
   require "codecov"
 
-  SimpleCov.start do
+  SimpleCov.configure do
     add_filter "/spec/"
     add_filter "/lib/shiftable/version.rb"
 

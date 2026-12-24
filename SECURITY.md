@@ -2,13 +2,20 @@
 
 ## Supported Versions
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 0.7.x     | :white_check_mark: |
-| < 0.7   | :x:                |
+| Version  | Supported |
+|----------|-----------|
+| 0.latest | ✅         |
 
 ## Security contact information
 
-To report a security vulnerability, please use the
-[Tidelift security contact](https://tidelift.com/security).
-Tidelift will coordinate the fix and disclosure.
+To report a security vulnerability, please use
+[GitHub Private Vulnerability Reporting](https://github.com/galtzo-floss/shiftable/security/advisories/new).
+GitHub will coordinate the fix and disclosure privately with the maintainers.
+
+## Additional Support
+
+If you are interested in support for versions older than the latest release,
+please consider sponsoring the project / maintainer @ https://liberapay.com/pboling/donate,
+or find other sponsorship links in the [README].
+
+[README]: README.md

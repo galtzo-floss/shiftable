@@ -6,8 +6,8 @@ RSpec.describe Shiftable::Single do
       BadBlasterBTO.shooter_shift_single(shift_to: shift_to, shift_from: shift_from)
     end
 
-    let(:shift_to) { create :captain }
-    let(:shift_from) { create :captain }
+    let(:shift_to) { create(:captain) }
+    let(:shift_from) { create(:captain) }
 
     it "raises error" do
       block_is_expected.to raise_error(ArgumentError, "Unable to find belongs_to: :421 in BadBlasterBTO")
@@ -19,8 +19,8 @@ RSpec.describe Shiftable::Single do
       BadBlasterHM.shooter_shift_single(shift_to: shift_to, shift_from: shift_from)
     end
 
-    let(:shift_to) { create :captain }
-    let(:shift_from) { create :captain }
+    let(:shift_to) { create(:captain) }
+    let(:shift_from) { create(:captain) }
 
     it "raises error" do
       block_is_expected.to raise_error(ArgumentError, "Unable to find has_one: :401 in Captain")
@@ -29,10 +29,10 @@ RSpec.describe Shiftable::Single do
 
   describe "with side effects" do
     let(:factory) { :captain }
-    let(:shift_to) { create :captain }
-    let(:shift_from) { create :captain }
-    let(:to_shift_blocker) { create :blaster, :big, captain: shift_to }
-    let(:to_be_shifted) { create :blaster, :big, captain: shift_from }
+    let(:shift_to) { create(:captain) }
+    let(:shift_from) { create(:captain) }
+    let(:to_shift_blocker) { create(:blaster, :big, captain: shift_to) }
+    let(:to_be_shifted) { create(:blaster, :big, captain: shift_from) }
 
     context "with before_shift" do
       subject(:shift_single_alt) do

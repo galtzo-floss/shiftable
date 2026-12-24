@@ -3,10 +3,10 @@
 RSpec.describe Spaceship do
   it_behaves_like "a shiftable single record", precheck: true do
     let(:factory) { :captain }
-    let(:shift_to) { create :captain }
-    let(:shift_from) { create :captain }
-    let(:to_shift_blocker) { create :spaceship, captain: shift_to }
-    let(:to_be_shifted) { create :spaceship, captain: shift_from }
+    let(:shift_to) { create(:captain) }
+    let(:shift_from) { create(:captain) }
+    let(:to_shift_blocker) { create(:spaceship, captain: shift_to) }
+    let(:to_be_shifted) { create(:spaceship, captain: shift_from) }
 
     describe "wrapper" do
       subject(:shift_cx) { described_class.shift_single(shift_to: shift_to, shift_from: shift_from) }

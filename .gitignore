@@ -11,7 +11,44 @@
 .rspec_status
 
 # Bundler
-Gemfile.lock
 
 # ActiveRecord
 /spec/config/debug.log
+# Build Artifacts
+/tmp/*
+!/tmp/.gitignore
+*.gem
+# Bundler
+/vendor/bundle*/
+/gemfiles/*.lock
+/gemfiles/**/*.gemfile.lock
+/gemfiles/.bundle/
+/gemfiles/.bundle/config
+/gemfiles/vendor/
+Appraisal.*.gemfile.lock
+Gemfile.local.lock
+# Specs
+/spec/internal/log/
+/results/
+.output.txt
+# Documentation
+/.yardoc/
+/rdoc/
+# Ruby Version Managers (RVM, rbenv, etc)
+# Ignored because we currently use mise.toml
+.rvmrc
+.ruby-version
+.ruby-gemset
+.tool-versions
+# Benchmarking
+/measurement/
+# Debugger detritus
+.byebug_history
+# Local environment overrides (KEY=value, loaded by mise via dotenvy)
+.env.local
+# OS Detritus
+.DS_Store
+# Editors
+*~
+# Sentinels
+.floss_funding.*.lock

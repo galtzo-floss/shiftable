@@ -79,7 +79,7 @@ shared_examples_for "is a shiftable polymorphic collection" do
           expect(described_class.where(described_class.send(:"#{method_prefix}shift_pcx_column") => shift_to.id).pluck(:id)).to eq([existing_record.id])
           shift_pcx
           expect(described_class.where(described_class.send(:"#{method_prefix}shift_pcx_column") => shift_to.id).pluck(:id)).to eq([to_be_shifted.id,
-                                                                                                                                    existing_record.id])
+            existing_record.id])
         end
       end
 
@@ -96,7 +96,7 @@ shared_examples_for "is a shiftable polymorphic collection" do
 
         it "moves existing record" do
           to_be_shifted
-          expect(described_class.where(described_class.send(:"#{method_prefix}shift_pcx_column") => shift_to.id).pluck(:id)).to eq([])
+          expect(described_class.where(described_class.send(:"#{method_prefix}shift_pcx_column") => shift_to.id).pluck(:id)).to be_empty
           shift_pcx
           expect(described_class.where(described_class.send(:"#{method_prefix}shift_pcx_column") => shift_to.id).pluck(:id)).to eq([to_be_shifted.id])
         end

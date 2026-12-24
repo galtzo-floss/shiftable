@@ -2,7 +2,7 @@
 
 module Shiftable
   class ModSignature
-    VALID_ASSOCIATIONS = { sg: %i[belongs_to has_one], cx: %i[belongs_to has_many], pcx: %i[belongs_to has_many] }.freeze
+    VALID_ASSOCIATIONS = {sg: %i[belongs_to has_one], cx: %i[belongs_to has_many], pcx: %i[belongs_to has_many]}.freeze
     VALID_TYPES = VALID_ASSOCIATIONS.keys.dup.freeze
     DEFAULT_BEFORE_SHIFT = ->(*_) { true }
     attr_reader :associations, :options, :type, :base
@@ -171,7 +171,7 @@ module Shiftable
       reflection.foreign_key
     end
 
-    alias shift_sg_column shift_column
-    alias shift_cx_column shift_column
+    alias_method :shift_sg_column, :shift_column
+    alias_method :shift_cx_column, :shift_column
   end
 end
