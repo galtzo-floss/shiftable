@@ -163,7 +163,11 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261212-006 - Generated `Appraisal.root.gemfile` loads `gemfiles/modular/templating.gemfile` under plain Bundler (`bundle check`/`install`/`update`) when `K_JEM_TEMPLATING=true` or `STRUCTUREDMERGE_DEV` is set, not only inside `generator_only`, so unreleased StructuredMerge siblings resolve outside Appraisal generation.
 
+- Relaxed the sqlite3 development dependency from `~> 1` to `>= 1.4, < 3`; activerecord 8.1 requires sqlite3 >= 2.1, so every lane resolving activerecord 8.x failed to establish the test database connection (`can't activate sqlite3 (>= 2.1), already activated sqlite3-1.7.3`).
+
 ### Security
+
+- Resolves sqlite3 GHSA-28hh-pr2h-2w89 (>= 2.9.5), GHSA-4fqr-96q8-xrfx (>= 2.10.2), and GHSA-mwm8-39rw-8826 (>= 2.9.6); the bundle now resolves sqlite3 2.11.0 on current Rubies.
 
 ## [0.7.0] - 2021-11-15
 ### Changed

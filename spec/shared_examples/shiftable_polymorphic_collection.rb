@@ -13,7 +13,7 @@
 #     let(:static_polymorph) { create :space_treaty_signature, space_treaty: space_treaty, signatory: static_signatory }
 #     let(:method_prefix) { "space_federation_" }
 #   end
-shared_examples_for "is a shiftable polymorphic collection" do
+RSpec.shared_examples_for "is a shiftable polymorphic collection" do
   describe "#shift_pcx" do
     context "when shift_to is nil" do
       subject(:shift_pcx) { described_class.send(:"#{method_prefix}shift_pcx", shift_to: nil, shift_from: shift_from) }

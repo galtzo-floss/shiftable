@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-shared_examples_for "valid factory" do
+RSpec.shared_examples_for "valid factory" do
   it "does not raise error on build" do
     expect { build(*factory) }.not_to raise_error
   end

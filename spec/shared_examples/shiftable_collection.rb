@@ -8,7 +8,7 @@
 #     let(:existing_record) { create :spaceship, captain: shift_to }
 #     let(:to_be_shifted) { create :spaceship, captain: shift_from }
 #   end
-shared_examples_for "a shiftable collection" do
+RSpec.shared_examples_for "a shiftable collection" do
   describe "#shift_cx" do
     context "when shift_to is nil" do
       subject(:shift) { described_class.shift_cx(shift_to: nil, shift_from: shift_from) }

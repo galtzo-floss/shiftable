@@ -8,7 +8,7 @@
 #     let(:to_shift_blocker) { create :spaceship, captain: shift_to }
 #     let(:to_be_shifted) { create :spaceship, captain: shift_from }
 #   end
-shared_examples_for "a shiftable single record" do |options|
+RSpec.shared_examples_for "a shiftable single record" do |options|
   describe "#shift_single" do
     context "when shift_to is nil" do
       subject(:shift) { described_class.shift_single(shift_to: nil, shift_from: shift_from) }
