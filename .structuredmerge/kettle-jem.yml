@@ -111,6 +111,16 @@ dependency_conflicts:
   # Set true only after every discovered conflict has an intentional action.
   reviewed: true
   resolve:
+    - gem: yard
+      direct: shiftable.gemspec
+      modular: gemfiles/modular/documentation.gemfile
+      action: remove_modular_gem
+      reason: "The gemspec owns the project's documentation dependency."
+    - gem: debug
+      direct: shiftable.gemspec
+      modular: gemfiles/modular/debug.gemfile
+      action: remove_direct_gem
+      reason: "debug is template-managed via gemfiles/modular/debug.gemfile (platform :mri); it ships a native C extension with no jruby/truffleruby release."
     # The gemspec defines the released runtime contract. runtime_heads
     # intentionally resolves version_gem from main to detect upstream changes
     # before release, so both declarations must remain.
@@ -157,6 +167,7 @@ engines:
 # `bundle lock --add-platform`.
 platforms:
   - linux
+# Ruby version policy.
 ruby:
   # Lowest MRI Ruby version for generated CI workflows, Appraisals, and
   # test/development dependency assumptions. This is intentionally separate
@@ -436,6 +447,15 @@ readme:
 #     are all present, a use-case guide table is added to README and LICENSE.md.
 licenses:
   - MIT
+# Apache SkyWalking Eyes dependency license overrides.
+# Use these when license-eye cannot identify a dependency license from the
+# package metadata or gem contents. Entries render under
+# dependency.licenses in .licenserc.yaml.
+#
+# Supported fields:
+#   name    - dependency name exactly as reported by license-eye
+#   license - SPDX license identifier to assign
+#   version - optional dependency version for a narrower override
 license_eye:
   dependency_licenses:
     - name: simplecov-rcov
